@@ -1,22 +1,20 @@
 # Explore the Tree!
 
-<details><summary> root </summary><blockquote>
+<details><summary> game </summary><blockquote>
 
-<details><summary> bin </summary><blockquote>
+<details><summary> debug </summary><blockquote>
 
-<details><summary> nest1 </summary><blockquote>
+<details><summary> player </summary><blockquote>
 
-~~~
-a
-b
-c
-~~~
+position = {x, y} \
+MoveTo(x,y) \
+
 </blockquote></details>
 <details><summary> nest2 </summary><blockquote>
 
-a
-b
-c
+a \
+b \
+c \
 </blockquote></details>
 
 ~~~
