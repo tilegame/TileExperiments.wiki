@@ -12,10 +12,10 @@ Wednesday, 5 Sept | Move and Chat
 
 - [x] connect to websocket. 
 - [x] can send and receive JSON messages.
-- [ ] add (username) to list of players online.
+- [x] add (username) to list of players online.
 - [ ] remove (username) from the list.
-- [ ] view a list of all players online.
-- [ ] get status & attributes of nearby players.
+- [x] view a list of all players online.
+- [ ] get status & attributes of players from server.
 
 ## Movement
 
@@ -23,7 +23,7 @@ Wednesday, 5 Sept | Move and Chat
 - [ ] setTarget(x,y) when you click or tap on a square.
 - [ ] requestAnimationFrame() will redraw characters correctly.
 - [ ] define a fixed tick rate.
-- [ ] **Final Test:** moveTo(x,y) correctly reaches destination at the correct speed.
+- [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering framerates.
 
 
 
