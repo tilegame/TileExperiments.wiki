@@ -20,7 +20,7 @@ Wednesday, 5 Sept | In-game Chat
 
 ## 2. Websockets
 
-- [ ] connect to websocket. 
+- [x] connect to websocket. 
 - [ ] add (username, id) to list of players online.
 - [ ] view number of players online.
 - [ ] view a list of players online.
