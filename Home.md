@@ -1,8 +1,6 @@
-## Main Pages
+[[The Game Object]] documentation (TODO later)
 
-- [[The Game Object]] documentation (TODO later)
-
-- [[Planned Stuff]] for upcoming game features.
+[[Planned Stuff]] for upcoming game features.
 
 
 # Current Roadmap
