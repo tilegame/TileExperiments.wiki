@@ -8,14 +8,14 @@ Finish by         | Goal Name
 Wednesday, 5 Sept | Move and Chat
 
 
-## Websockets
+## Websockets :heavy_check_mark:
 
 - [x] connect to websocket. 
 - [x] can send and receive JSON messages.
 - [x] add (username) to list of players online.
-- [ ] remove (username) from the list.
+- [x] remove (username) from the list.
 - [x] view a list of all players online.
-- [ ] get status & attributes of players from server.
+- [x] get status & attributes of players from server.
 
 ## Movement
 
