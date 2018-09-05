@@ -8,6 +8,7 @@ Finish by         | Goal Name
 Wednesday, 5 Sept | Move and Chat
 
 
+
 ## Websockets :heavy_check_mark:
 
 - [x] connect to websocket. 
@@ -37,4 +38,7 @@ Wednesday, 5 Sept | Move and Chat
 - [ ] clear messages after some X amount of time.
 - [ ] add a chat bar & send button and the bottom of the screen.
 - [ ] **Final Test:** 2 people online can have a conversation.
+
+
+
 
