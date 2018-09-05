@@ -1,5 +1,3 @@
-# Up Next
-
 Approx | Description
 -------|--------------
 10 | persistant sessions
