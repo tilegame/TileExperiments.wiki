@@ -17,13 +17,15 @@ Wednesday, 5 Sept | Move and Chat
 - [x] view a list of all players online.
 - [x] get status & attributes of players from server.
 
-## Movement
+## Players and Movement
 
+- [ ] other players are visible on the screen
+- [ ] player location is updated when receiving a relevant server message
 - [x] setPos(x,y) directly moves player
 - [ ] setTarget(x,y) when you click or tap on a square.
 - [ ] requestAnimationFrame() will redraw characters correctly.
 - [ ] define a fixed tick rate.
-- [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering framerates.
+- [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering frame rates.
 
 
 
