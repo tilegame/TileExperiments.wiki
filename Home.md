@@ -28,7 +28,7 @@ friday, 7 Sept | Move and Chat
 - [ ] setTarget(x,y) when you click or tap on a square.
 - [ ] requestAnimationFrame() will redraw characters correctly.
 - [x] define a fixed tick rate.
-- [ ] all active clients are sent a game tick message
+- [x] all active clients are sent a game tick message
 - [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering frame rates.
 
 
