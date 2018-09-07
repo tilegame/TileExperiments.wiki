@@ -25,12 +25,11 @@ friday, 7 Sept | Move and Chat
 - [x] other players are visible on the screen
 - [x] player location is updated when receiving a relevant server message
 - [x] setPos(x,y) directly moves player
-- [ ] setTarget(x,y) when you click or tap on a square.
-- [ ] requestAnimationFrame() will redraw characters correctly.
 - [x] define a fixed tick rate.
 - [x] all active clients are sent a game tick message
+- [ ] player.setTarget(x,y) when you click or tap on a square.
 - [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering frame rates.
-
+- [ ] (*deferred*) use requestAnimationFrame() to make smooth movements between tiles.
 
 
 
