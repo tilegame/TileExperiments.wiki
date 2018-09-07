@@ -7,7 +7,7 @@
 
 Finish by         | Goal Name
 ------------------|--------------------
-Wednesday, 5 Sept | Move and Chat
+friday, 7 Sept | Move and Chat
 
 
 
@@ -22,12 +22,13 @@ Wednesday, 5 Sept | Move and Chat
 
 ## Players and Movement
 
-- [ ] other players are visible on the screen
-- [ ] player location is updated when receiving a relevant server message
+- [x] other players are visible on the screen
+- [x] player location is updated when receiving a relevant server message
 - [x] setPos(x,y) directly moves player
 - [ ] setTarget(x,y) when you click or tap on a square.
 - [ ] requestAnimationFrame() will redraw characters correctly.
-- [ ] define a fixed tick rate.
+- [x] define a fixed tick rate.
+- [ ] all active clients are sent a game tick message
 - [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering frame rates.
 
 
