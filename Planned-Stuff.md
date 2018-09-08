@@ -6,6 +6,10 @@
 - [ ] (**experiment**) try out CSS animations for changing the player image.
 - [ ] (**experiment**) try out CSS animations for actually moving the canvas around the screen toward it's next tile.
 
+## 
+
+
+## Example Dates
 Approx | Description
 -------|--------------
 10 | persistant sessions
