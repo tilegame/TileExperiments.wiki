@@ -8,8 +8,8 @@
 ☑️ | Finish by | Goal 
 ---|-----------|-------
 ☑️ | Thursday, 7 Sept | Movement
- | Sunday, 9 Sept | Chat
- | Wednesday, 12 Sept | Animations
+_ | Sunday, 9 Sept | Chat
+_ | Wednesday, 12 Sept | Animations
 
 
 
