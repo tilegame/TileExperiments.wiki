@@ -5,10 +5,11 @@
 
 # Current Roadmap
 
-Finish by         | Goal Name
-------------------|--------------------
-friday, 7 Sept | Move and Chat
-Sunday, 9 Sept | player sprites
+☑️ | Finish by | Goal 
+---|-----------|-------
+☑️ | Thursday, 7 Sept | Movement
+ | Sunday, 9 Sept | Chat
+ | Wednesday, 12 Sept | Animations
 
 
 
@@ -35,9 +36,9 @@ Sunday, 9 Sept | player sprites
 
 ## Chat 
 
-- [ ] send/receive chat messages in a global chatroom.
-- [ ] draw chat messages above player's heads.
-- [ ] clear messages after some X amount of time.
+- [x] send/receive chat messages in a global chatroom.
+- [x] draw chat messages above player's heads.
+- [x] clear messages after some X amount of time.
 - [ ] add a chat bar & send button and the bottom of the screen.
 - [ ] **Final Test:** 2 people online can have a conversation.
 
