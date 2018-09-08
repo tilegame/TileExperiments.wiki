@@ -8,6 +8,7 @@
 Finish by         | Goal Name
 ------------------|--------------------
 friday, 7 Sept | Move and Chat
+Sunday, 9 Sept | player images and sprites
 
 
 
