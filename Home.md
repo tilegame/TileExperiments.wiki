@@ -5,11 +5,11 @@
 
 # Current Roadmap
 
-☑️ | Finish by | Goal 
+- | Finish by | Goal 
 ---|-----------|-------
 ☑️ | Thursday, 7 Sept | Movement
-_ | Sunday, 9 Sept | Chat
-_ | Wednesday, 12 Sept | Animations
+- | Sunday, 9 Sept | Chat
+- | Wednesday, 12 Sept | Animations
 
 
 
