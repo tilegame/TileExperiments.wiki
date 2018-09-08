@@ -8,7 +8,7 @@
 Finish by         | Goal Name
 ------------------|--------------------
 friday, 7 Sept | Move and Chat
-Sunday, 9 Sept | player images and sprites
+Sunday, 9 Sept | player sprites
 
 
 
@@ -21,7 +21,7 @@ Sunday, 9 Sept | player images and sprites
 - [x] view a list of all players online.
 - [x] get status & attributes of players from server.
 
-## Players and Movement
+## :heavy_check_mark: Players and Movement
 
 - [x] other players are visible on the screen
 - [x] player location is updated when receiving a relevant server message
@@ -30,7 +30,6 @@ Sunday, 9 Sept | player images and sprites
 - [x] all active clients are sent a game tick message
 - [x] player.setTarget(x,y) when you click or tap on a square.
 - [x] movements visible by other clients.
-- [ ] (*deferred*) use requestAnimationFrame() to make smooth movements between tiles.
 
 
 
