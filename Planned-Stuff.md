@@ -6,7 +6,15 @@
 - [ ] (**experiment**) try out CSS animations for changing the player image.
 - [ ] (**experiment**) try out CSS animations for actually moving the canvas around the screen toward it's next tile.
 
-## 
+## temporary usernames
+
+- [ ] use LocalStorage web APIs to temporarily save a unique username.
+- [ ] server keeps usernames attached to client connections.
+- [ ] server deletes the player object from the PlayerList when the client is disconnected.
+
+## Persistent Sessions
+
+TODO
 
 
 ## Example Dates
