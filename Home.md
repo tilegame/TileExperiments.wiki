@@ -27,8 +27,8 @@ friday, 7 Sept | Move and Chat
 - [x] setPos(x,y) directly moves player
 - [x] define a fixed tick rate.
 - [x] all active clients are sent a game tick message
-- [ ] player.setTarget(x,y) when you click or tap on a square.
-- [ ] **Final Test:** moveTo(x,y) reaches the correct destination at a uniform speed, regardless of rendering frame rates.
+- [x] player.setTarget(x,y) when you click or tap on a square.
+- [x] movements visible by other clients.
 - [ ] (*deferred*) use requestAnimationFrame() to make smooth movements between tiles.
 
 
