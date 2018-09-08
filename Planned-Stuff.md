@@ -1,3 +1,11 @@
+## Player Sprites and Animation
+
+- [ ] use requestAnimationFrame() to make smooth movements between tiles.
+- [ ] add an image (or several images) that is drawn on the player canvas
+- [ ] as player moves
+- [ ] (**experiment**) try out CSS animations for changing the player image.
+- [ ] (**experiment**) try out CSS animations for actually moving the canvas around the screen toward it's next tile.
+
 Approx | Description
 -------|--------------
 10 | persistant sessions
