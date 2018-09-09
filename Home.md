@@ -3,11 +3,11 @@
 [[Planned Stuff]] for upcoming game features.
 
 
-# Roadmap September
+# Roadmap for September
 
 _ | Date    | Goal 
 --|---------|-------
-☑️ | Wed 6   | Websockets 
+☑️ | Mon 3   | Websockets 
 ☑️ | Thur 7  | Movement
 ☑️ | Sun 9   | Chat
 _ | Wed 12  | Scrolling Map
