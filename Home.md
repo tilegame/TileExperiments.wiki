@@ -43,5 +43,17 @@ _ | Wednesday, 12 Sept | Animations
 - [x] **Final Test:** 2 people online can have a conversation.
 
 
+## Player Sprites and Animation
 
+- [ ] use requestAnimationFrame() to make smooth movements between tiles.
+- [ ] add an image (or several images) that is drawn on the player canvas
+- [ ] as player moves
+- [ ] (**experiment**) try out CSS animations for changing the player image.
+- [ ] (**experiment**) try out CSS animations for actually moving the canvas around the screen toward it's next tile.
+
+## temporary usernames
+
+- [ ] use LocalStorage web APIs to temporarily save a unique username.
+- [ ] server keeps usernames attached to client connections.
+- [ ] server deletes the player object from the PlayerList when the client is disconnected.
 
