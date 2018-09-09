@@ -13,7 +13,7 @@ _ | Wednesday, 12 Sept | Animations
 
 
 
-## Websockets :heavy_check_mark:
+## ☑️ Websockets
 
 - [x] connect to websocket. 
 - [x] can send and receive JSON messages.
@@ -22,7 +22,7 @@ _ | Wednesday, 12 Sept | Animations
 - [x] view a list of all players online.
 - [x] get status & attributes of players from server.
 
-## :heavy_check_mark: Players and Movement
+## ☑️ Players and Movement
 
 - [x] other players are visible on the screen
 - [x] player location is updated when receiving a relevant server message
@@ -34,7 +34,7 @@ _ | Wednesday, 12 Sept | Animations
 
 
 
-## Chat 
+## ☑️ Chat 
 
 - [x] send/receive chat messages in a global chatroom.
 - [x] draw chat messages above player's heads.
