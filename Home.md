@@ -3,13 +3,17 @@
 [[Planned Stuff]] for upcoming game features.
 
 
-# Current Roadmap
+# Roadmap September
 
-_ | Finish by | Goal 
----|-----------|-------
-☑️ | Thursday, 7 Sept | Movement
-☑️ | Sunday, 9 Sept | Chat
-_ | Wednesday, 12 Sept | Animations
+_ | Date    | Goal 
+--|---------|-------
+☑️ | Wed 6   | Websockets 
+☑️ | Thur 7  | Movement
+☑️ | Sun 9   | Chat
+_ | Wed 12  | Scrolling Map
+_ | Sat 15  | Sprites
+_ | Tues 18 | ...
+_ | Sun 23  | ...
 
 
 
@@ -42,6 +46,13 @@ _ | Wednesday, 12 Sept | Animations
 - [x] add a chat bar & send button and the bottom of the screen.
 - [x] **Final Test:** 2 people online can have a conversation.
 
+## Scrolling Map
+
+- [ ] identify certain "critical" points that trigger "map slide" events when the main player reaches them.
+- [ ] Render new MapBlocks from game data.
+- [ ] Move the MapBlocks to their correct places.
+- [ ] Update variables that are used to place players, objects, and chat boxes on the screen.  Make sure there are no bugs.
+- [ ] **Final Test:** Able to traverse a large map from one side to the other without being bothered by rendering.
 
 ## Player Sprites and Animation
 
