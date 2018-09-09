@@ -8,7 +8,7 @@
 _ | Finish by | Goal 
 ---|-----------|-------
 ☑️ | Thursday, 7 Sept | Movement
-_ | Sunday, 9 Sept | Chat
+☑️ | Sunday, 9 Sept | Chat
 _ | Wednesday, 12 Sept | Animations
 
 
@@ -39,8 +39,8 @@ _ | Wednesday, 12 Sept | Animations
 - [x] send/receive chat messages in a global chatroom.
 - [x] draw chat messages above player's heads.
 - [x] clear messages after some X amount of time.
-- [ ] add a chat bar & send button and the bottom of the screen.
-- [ ] **Final Test:** 2 people online can have a conversation.
+- [x] add a chat bar & send button and the bottom of the screen.
+- [x] **Final Test:** 2 people online can have a conversation.
 
 
 
