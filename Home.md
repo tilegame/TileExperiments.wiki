@@ -57,10 +57,9 @@ _ | Sun 23  | ...
 ## Player Sprites and Animation
 
 - [ ] use requestAnimationFrame() to make smooth movements between tiles.
-- [ ] add an image (or several images) that is drawn on the player canvas
-- [ ] as player moves
+- [x] add an image (or several images) that is drawn on the player canvas
+- [ ] cat walking animation as player moves
 - [ ] (**experiment**) try out CSS animations for changing the player image.
-- [ ] (**experiment**) try out CSS animations for actually moving the canvas around the screen toward it's next tile.
 
 ## temporary usernames
 
@@ -68,3 +67,13 @@ _ | Sun 23  | ...
 - [ ] server keeps usernames attached to client connections.
 - [ ] server deletes the player object from the PlayerList when the client is disconnected.
 
+## GamePlay
+
+- [ ] Write down the following, and turn them into roadmarks.
+
+NOTES:
+- simple objective.
+- requirements to complete objective.
+- challenges along the way.
+- things that will help you overcome those challenges.
+- mechanics
